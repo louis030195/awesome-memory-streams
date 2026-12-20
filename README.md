@@ -19,6 +19,7 @@ For a long time no one built this as a real product because it means collecting 
 - [OpenRecall](https://github.com/openrecall/openrecall) — open-source, privacy-first take on Windows Recall
 - [OBS Studio](https://obsproject.com) — capture and record your screen and audio
 - [Limitless](https://www.limitless.ai/) — formerly Rewind.ai; acquired by Meta (Dec 2025), Rewind desktop app being wound down
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 
 ### Senses
 
